@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://sipe-website.kwizerahonorre.workers.dev/sitemap.xml
