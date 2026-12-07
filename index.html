@@ -4,11 +4,63 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>SiPE Ltd | Sound Insulation & Power Engineering</title>
 
-<link rel="icon" type="image/png" href="logo.png">
+<title>SiPE Ltd | Soundproofing, Interior Design & Engineering Rwanda</title>
+
+<meta name="description" content="SiPE Ltd provides professional soundproofing, acoustic solutions, interior design, ceiling installation, electrical engineering, CCTV and office renovation services in Kigali, Rwanda.">
+
+<meta name="robots" content="index, follow">
+<meta name="author" content="Sound Insulation & Power Engineering Ltd">
+
+<link rel="canonical" href="https://sipe-website.kwizerahonorre.workers.dev/">
+<link rel="icon" type="image/png" href="/logo.png">
+<link rel="apple-touch-icon" href="/logo.png">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SiPE Ltd">
+<meta property="og:title" content="SiPE Ltd | Professional Engineering Solutions Rwanda">
+<meta property="og:description" content="Acoustic solutions, soundproofing, interior design and engineering services in Rwanda.">
+<meta property="og:url" content="https://sipe-website.kwizerahonorre.workers.dev/">
+<meta property="og:image" content="https://sipe-website.kwizerahonorre.workers.dev/logo.png">
+
+<script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@graph": [
+        {
+            "@type": "WebSite",
+            "name": "SiPE Ltd",
+            "alternateName": "Sound Insulation & Power Engineering Ltd",
+            "url": "https://sipe-website.kwizerahonorre.workers.dev/"
+        },
+        {
+            "@type": "Organization",
+            "name": "Sound Insulation & Power Engineering Ltd",
+            "alternateName": "SiPE Ltd",
+            "url": "https://sipe-website.kwizerahonorre.workers.dev/",
+            "logo": "https://sipe-website.kwizerahonorre.workers.dev/logo.png",
+            "telephone": "+250788985802",
+            "email": "sipe5394@gmail.com",
+            "address": {
+                "@type": "PostalAddress",
+                "addressLocality": "Kigali",
+                "addressCountry": "RW"
+            },
+            "areaServed": "Rwanda"
+        }
+    ]
+}
+</script>
 
 <style>
+:root {
+    --navy: #081d35;
+    --blue: #24577c;
+    --gold: #e8b64c;
+    --white: #ffffff;
+    --light: #f4f6f8;
+}
+
 * {
     box-sizing: border-box;
 }
@@ -20,55 +72,52 @@ html {
 body {
     margin: 0;
     font-family: Arial, sans-serif;
-    background: #f4f6f8;
+    background: var(--light);
     color: #172536;
 }
 
 header {
-    background: #081d35;
+    background: var(--navy);
     color: white;
-    padding: 15px 6%;
+    padding: 18px 6%;
     display: flex;
     justify-content: space-between;
     align-items: center;
     flex-wrap: wrap;
-    gap: 20px;
+    gap: 25px;
 }
 
-.logo {
+.brand {
     display: flex;
     align-items: center;
-    gap: 15px;
-    text-decoration: none;
+    gap: 18px;
 }
 
-.logo img {
-    width: 85px;
-    height: 85px;
+.brand img {
+    width: 95px;
+    height: 95px;
     object-fit: contain;
     background: white;
-    border-radius: 8px;
-    padding: 5px;
+    border-radius: 10px;
+    padding: 8px;
 }
 
-.logo-text {
-    font-size: 30px;
+.brand-name {
+    color: var(--gold);
+    font-size: 32px;
     font-weight: bold;
-    color: #e8b64c;
 }
 
-.logo-text small {
+.brand small {
     display: block;
-    font-size: 11px;
-    color: white;
-    font-weight: normal;
-    margin-top: 5px;
+    margin-top: 8px;
+    font-size: 13px;
 }
 
 nav {
     display: flex;
     flex-wrap: wrap;
-    gap: 20px;
+    gap: 24px;
 }
 
 nav a {
@@ -78,20 +127,26 @@ nav a {
 }
 
 nav a:hover {
-    color: #e8b64c;
+    color: var(--gold);
 }
 
 .hero {
-    background: linear-gradient(120deg, #081d35, #24577c);
+    background: linear-gradient(120deg, var(--navy), var(--blue));
     color: white;
     text-align: center;
-    padding: 110px 20px;
+    padding: 125px 20px;
+}
+
+.hero .welcome {
+    color: var(--gold);
+    font-weight: bold;
+    letter-spacing: 3px;
 }
 
 .hero h1 {
-    font-size: clamp(30px, 5vw, 52px);
-    max-width: 900px;
-    margin: 20px auto;
+    font-size: clamp(32px, 5vw, 58px);
+    max-width: 1000px;
+    margin: 25px auto;
 }
 
 .hero p {
@@ -99,67 +154,71 @@ nav a:hover {
     line-height: 1.7;
 }
 
-.welcome {
-    color: #e8b64c;
-    letter-spacing: 3px;
-    font-weight: bold;
-}
-
 .btn {
     display: inline-block;
-    background: #e8b64c;
-    color: #081d35;
-    padding: 15px 28px;
+    background: var(--gold);
+    color: var(--navy);
+    padding: 15px 25px;
     text-decoration: none;
-    border-radius: 5px;
+    border-radius: 6px;
     font-weight: bold;
-    margin-top: 20px;
-    transition: 0.3s;
+    margin: 10px 5px;
 }
 
 .btn:hover {
-    background: white;
+    background: #ffd477;
+}
+
+.btn-outline {
+    background: transparent;
+    color: white;
+    border: 2px solid var(--gold);
+}
+
+.btn-outline:hover {
+    background: var(--gold);
+    color: var(--navy);
 }
 
 section {
-    padding: 65px 7%;
+    padding: 70px 7%;
 }
 
 h2 {
     text-align: center;
-    font-size: 32px;
+    font-size: 34px;
+    margin-bottom: 25px;
 }
 
 .intro {
-    max-width: 850px;
+    max-width: 900px;
     margin: auto;
     text-align: center;
-    line-height: 1.8;
+    line-height: 1.9;
 }
 
 .services {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
     gap: 24px;
-    margin-top: 35px;
+    margin-top: 40px;
 }
 
 .service {
     background: white;
     padding: 28px;
     border-radius: 8px;
-    border-top: 4px solid #e8b64c;
+    border-top: 4px solid var(--gold);
     box-shadow: 0 4px 15px #0000000d;
-    transition: 0.3s;
+    transition: transform 0.2s;
 }
 
 .service:hover {
     transform: translateY(-5px);
-    box-shadow: 0 8px 20px #00000018;
 }
 
 .service h3 {
-    color: #081d35;
+    color: var(--navy);
 }
 
 .service p {
@@ -171,41 +230,73 @@ h2 {
     text-align: center;
 }
 
+#why-us {
+    background: #eaf0f5;
+}
+
 #contact {
     background: #102d49;
     color: white;
     text-align: center;
 }
 
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 20px;
+    max-width: 1000px;
+    margin: 35px auto;
+}
+
+.contact-card {
+    background: #ffffff12;
+    padding: 25px 15px;
+    border-radius: 8px;
+    overflow-wrap: anywhere;
+}
+
+.contact-card a {
+    color: var(--gold);
+    text-decoration: none;
+}
+
+.whatsapp {
+    position: fixed;
+    bottom: 22px;
+    right: 22px;
+    background: #128c4a;
+    color: white;
+    padding: 16px 22px;
+    border-radius: 40px;
+    font-weight: bold;
+    text-decoration: none;
+    box-shadow: 0 4px 15px #00000040;
+    z-index: 1000;
+}
+
 footer {
-    background: #081d35;
+    background: var(--navy);
     color: white;
     text-align: center;
-    padding: 30px 20px;
+    padding: 30px 20px 85px;
 }
 
-.footer-logo {
-    width: 70px;
-    height: 70px;
-    object-fit: contain;
-    background: white;
-    padding: 5px;
-    border-radius: 8px;
+footer a {
+    color: var(--gold);
 }
 
-@media (max-width: 768px) {
+@media (max-width: 700px) {
     header {
-        flex-direction: column;
-        text-align: center;
+        justify-content: center;
     }
 
-    .logo img {
+    .brand img {
         width: 65px;
         height: 65px;
     }
 
-    .logo-text {
-        font-size: 25px;
+    .brand-name {
+        font-size: 26px;
     }
 
     nav {
@@ -215,11 +306,17 @@ footer {
     }
 
     .hero {
-        padding: 75px 20px;
+        padding: 80px 20px;
     }
 
     section {
         padding: 45px 5%;
+    }
+
+    .whatsapp {
+        bottom: 15px;
+        right: 15px;
+        padding: 13px 18px;
     }
 }
 </style>
@@ -228,15 +325,15 @@ footer {
 <body>
 
 <header>
-    <a class="logo" href="#home">
+    <div class="brand">
         <img src="logo.png" alt="SiPE Ltd Company Logo">
-        <div class="logo-text">
-            SiPE Ltd
-            <small>Sound Insulation &amp; Power Engineering</small>
+        <div>
+            <div class="brand-name">SiPE Ltd</div>
+            <small>Sound Insulation & Power Engineering</small>
         </div>
-    </a>
+    </div>
 
-    <nav>
+    <nav aria-label="Main navigation">
         <a href="#home">Home</a>
         <a href="#about">About Us</a>
         <a href="#services">Services</a>
@@ -245,99 +342,233 @@ footer {
     </nav>
 </header>
 
+<main>
+
 <div class="hero" id="home">
     <p class="welcome">WELCOME TO SiPE LTD</p>
 
-    <h1>Sound Insulation &amp; Power Engineering Ltd</h1>
+    <h1>Sound Insulation & Power Engineering Ltd</h1>
 
     <p>Professional Acoustic, Interior Design and Engineering Solutions in Rwanda.</p>
 
     <a class="btn" href="#services">Explore Our Services</a>
-    <a class="btn" href="#contact">Contact Us</a>
+
+    <a class="btn btn-outline" href="https://wa.me/250788985802?text=Hello%20SiPE%20Ltd%2C%20I%20would%20like%20to%20request%20a%20quotation." target="_blank" rel="noopener">Request a Quotation</a>
 </div>
 
 <section id="about">
+
     <h2>About Our Company</h2>
 
     <p class="intro">
-        Sound Insulation &amp; Power Engineering Ltd is a
-        Rwandan company specializing in acoustic solutions,
-        soundproofing, interior design, electrical installations
-        and engineering services. We are committed to delivering
-        quality, innovation and professional workmanship.
+        Sound Insulation & Power Engineering Ltd (SiPE Ltd)
+        is a Rwandan company based in Kigali, specializing
+        in acoustic solutions, soundproofing, interior and
+        exterior design, electrical installations and
+        engineering services.
+        We are committed to delivering quality, innovation,
+        functional designs and professional workmanship
+        for residential, commercial and institutional projects.
     </p>
+
 </section>
 
 <section id="services">
-    <h2>Our Services</h2>
+
+    <h2>Our Professional Services</h2>
+
+    <p class="intro">
+        Comprehensive engineering, acoustic and interior
+        solutions tailored to our clients' needs across Rwanda.
+    </p>
 
     <div class="services">
 
         <div class="service">
-            <h3>Acoustic &amp; Soundproofing</h3>
-            <p>Professional noise control and acoustic treatment solutions.</p>
+            <h3>Acoustic & Soundproofing</h3>
+            <p>Professional acoustic treatment, noise control,
+            acoustic wall panels, sound insulation and echo
+            reduction for churches, studios, offices and halls.</p>
         </div>
 
         <div class="service">
-            <h3>Interior &amp; Exterior Design</h3>
-            <p>Modern and functional designs for residential and commercial spaces.</p>
+            <h3>Interior & Exterior Design</h3>
+            <p>Modern and functional designs for residential,
+            commercial and institutional spaces.</p>
         </div>
 
         <div class="service">
             <h3>Ceiling Installation</h3>
-            <p>Gypsum, suspended and acoustic ceiling systems.</p>
+            <p>Gypsum ceilings, suspended ceilings,
+            acoustic ceilings and decorative ceiling systems.</p>
         </div>
 
         <div class="service">
             <h3>Electrical Installation</h3>
-            <p>Professional electrical installation and lighting solutions.</p>
+            <p>Electrical wiring, lighting systems,
+            distribution boards and professional electrical
+            installation services.</p>
         </div>
 
         <div class="service">
             <h3>CCTV Security Systems</h3>
-            <p>Security camera installation and surveillance solutions.</p>
+            <p>Security camera installation, video surveillance
+            and remote monitoring solutions.</p>
         </div>
 
         <div class="service">
             <h3>Fire Alarm Systems</h3>
-            <p>Fire detection and alarm system installation.</p>
+            <p>Fire detection, smoke detectors,
+            manual call points and fire alarm installation.</p>
         </div>
 
         <div class="service">
             <h3>Air Conditioning</h3>
-            <p>AC installation, maintenance and repair services.</p>
+            <p>Air conditioning installation,
+            maintenance and repair services.</p>
         </div>
 
         <div class="service">
             <h3>Office Renovation</h3>
-            <p>Office partitions, furniture, branding and workspace improvements.</p>
+            <p>Office partitions, workspace improvements,
+            customized furniture and professional office branding.</p>
         </div>
 
         <div class="service">
-            <h3>Kitchen &amp; Cabinet Design</h3>
-            <p>Customized kitchen cabinets and modern storage solutions.</p>
+            <h3>Kitchen & Cabinet Design</h3>
+            <p>Customized kitchen cabinets, MDF furniture,
+            wardrobes and modern storage solutions.</p>
+        </div>
+
+        <div class="service">
+            <h3>Church Stage Design</h3>
+            <p>Modern church stage backgrounds,
+            decorative panels, lighting and acoustic solutions.</p>
+        </div>
+
+        <div class="service">
+            <h3>Office Partitions</h3>
+            <p>Glass, aluminum, gypsum and acoustic
+            partition solutions for professional workplaces.</p>
+        </div>
+
+        <div class="service">
+            <h3>Branding & Signage</h3>
+            <p>Corporate branding, 3D lettering,
+            office signage and decorative wall solutions.</p>
         </div>
 
     </div>
 </section>
 
 <section id="projects">
+
     <h2>Our Projects</h2>
-    <p>Discover our engineering and interior design projects.</p>
-    <p>Project gallery coming soon.</p>
+
+    <p class="intro">
+        Discover our work in acoustic solutions,
+        interior design, office renovation and engineering.
+        Our project gallery is coming soon.
+    </p>
+
+    <a class="btn" href="#contact">Discuss Your Project</a>
+
+</section>
+
+<section id="why-us">
+
+    <h2>Why Choose SiPE Ltd?</h2>
+
+    <div class="services">
+
+        <div class="service">
+            <h3>Professional Workmanship</h3>
+            <p>Attention to detail and quality throughout
+            every stage of our projects.</p>
+        </div>
+
+        <div class="service">
+            <h3>Innovative Solutions</h3>
+            <p>Modern designs and practical engineering
+            solutions tailored to your space.</p>
+        </div>
+
+        <div class="service">
+            <h3>Customer Commitment</h3>
+            <p>Clear communication and solutions
+            focused on our clients' requirements.</p>
+        </div>
+
+    </div>
+
 </section>
 
 <section id="contact">
+
     <h2>Contact Us</h2>
-    <h3>Sound Insulation &amp; Power Engineering Ltd</h3>
-    <p>Kigali, Rwanda</p>
-    <p>Contact details coming soon.</p>
+
+    <h3>Sound Insulation & Power Engineering Ltd</h3>
+
+    <p>Let us help you bring your next project to life.</p>
+
+    <div class="contact-grid">
+
+        <div class="contact-card">
+            <h3>Telephone</h3>
+            <a href="tel:+250788985802">+250 788 985 802</a>
+        </div>
+
+        <div class="contact-card">
+            <h3>WhatsApp</h3>
+            <a href="https://wa.me/250788985802" target="_blank" rel="noopener">
+                +250 788 985 802
+            </a>
+        </div>
+
+        <div class="contact-card">
+            <h3>Email</h3>
+            <a href="mailto:sipe5394@gmail.com">
+                sipe5394@gmail.com
+            </a>
+        </div>
+
+        <div class="contact-card">
+            <h3>Location</h3>
+            <p>Kigali, Rwanda</p>
+        </div>
+
+    </div>
+
+    <a class="btn" href="tel:+250788985802">Call Now</a>
+
+    <a class="btn" href="https://wa.me/250788985802?text=Hello%20SiPE%20Ltd%2C%20I%20would%20like%20to%20request%20a%20quotation." target="_blank" rel="noopener">
+        Request a Quotation
+    </a>
+
+    <a class="btn btn-outline" href="mailto:sipe5394@gmail.com">
+        Send Email
+    </a>
+
 </section>
 
+</main>
+
+<a class="whatsapp" href="https://wa.me/250788985802" target="_blank" rel="noopener" aria-label="Contact SiPE Ltd on WhatsApp">
+    Chat on WhatsApp
+</a>
+
 <footer>
-    <img class="footer-logo" src="logo.png" alt="SiPE Ltd Logo">
-    <p>&copy; 2026 SiPE Ltd. All Rights Reserved.</p>
+
+    <p>© 2026 Sound Insulation & Power Engineering Ltd.</p>
+
+    <p>All Rights Reserved.</p>
+
     <p>Quality | Innovation | Professionalism</p>
+
+    <p>Kigali, Rwanda</p>
+
+    <a href="mailto:sipe5394@gmail.com">sipe5394@gmail.com</a>
+
 </footer>
 
 </body>
