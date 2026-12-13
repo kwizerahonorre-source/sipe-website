@@ -1,6 +1,24 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <!-- Google Analytics -->
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+
+function enableAnalytics() {
+    if (window.sipeAnalyticsEnabled) return;
+    window.sipeAnalyticsEnabled = true;
+
+    const script = document.createElement('script');
+    script.async = true;
+    script.src = 'https://www.googletagmanager.com/gtag/js?id=G-W2B3W5WVZR';
+    document.head.appendChild(script);
+
+    gtag('js', new Date());
+    gtag('config', 'G-W2B3W5WVZR');
+}
+</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
@@ -664,6 +682,54 @@ cards.forEach(card => card.querySelector('button').addEventListener('click', () 
 }));
 document.getElementById('gallery-close').addEventListener('click', () => viewer.close());
 viewer.addEventListener('click', e => { if(e.target === viewer) viewer.close(); });
+</script>
+    <!-- Cookie Consent -->
+<div id="cookie-banner" hidden style="position:fixed;bottom:90px;left:15px;right:15px;max-width:420px;background:#0c2238;color:#ffffff;padding:22px;border-radius:12px;z-index:9999;box-shadow:0 4px 20px #00000040;">
+    <h3 style="color:#e5c45b;margin-top:0;">Cookie Preferences</h3>
+    <p>We use analytics cookies to understand how visitors use our website and improve our services. You can accept or decline these cookies.</p>
+
+    <button type="button" onclick="setCookieConsent('accepted')" style="background:#d4af37;color:#0c2238;padding:12px;border:0;border-radius:6px;cursor:pointer;font-weight:bold;">
+        Accept cookies
+    </button>
+
+    <button type="button" onclick="setCookieConsent('declined')" style="background:#ffffff;color:#0c2238;padding:12px;border:0;border-radius:6px;cursor:pointer;font-weight:bold;">
+        Decline
+    </button>
+</div>
+
+<button type="button" onclick="document.getElementById('cookie-banner').hidden=false" style="position:fixed;bottom:15px;left:15px;background:#0c2238;color:#ffffff;padding:10px;border:1px solid #ffffff;border-radius:6px;z-index:1001;cursor:pointer;">
+    Cookie settings
+</button>
+
+<script>
+function setCookieConsent(choice) {
+    localStorage.setItem('sipe_cookie_consent', choice);
+
+    if (choice === 'accepted') {
+        window['ga-disable-G-W2B3W5WVZR'] = false;
+        enableAnalytics();
+    } else {
+        window['ga-disable-G-W2B3W5WVZR'] = true;
+
+        document.cookie.split(';').forEach(function(cookie) {
+            const name = cookie.split('=')[0].trim();
+            if (name === '_ga' || name.startsWith('_ga_')) {
+                document.cookie = name + '=; Max-Age=0; path=/';
+                document.cookie = name + '=; Max-Age=0; path=/; domain=' + location.hostname;
+            }
+        });
+    }
+
+    document.getElementById('cookie-banner').hidden = true;
+}
+
+const cookieChoice = localStorage.getItem('sipe_cookie_consent');
+
+if (cookieChoice === 'accepted') {
+    enableAnalytics();
+} else if (cookieChoice !== 'declined') {
+    document.getElementById('cookie-banner').hidden = false;
+}
 </script>
 </body>
 </html>
