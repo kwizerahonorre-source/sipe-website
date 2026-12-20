@@ -108,15 +108,21 @@ header {
     display: flex;
     align-items: center;
     gap: 18px;
+    max-width: 100%;
+    min-width: 0;
 }
 
+.brand > div { min-width: 0; }
+
 .brand img {
-    width: 95px;
-    height: 95px;
+    width: 100px;
+    height: 100px;
     object-fit: contain;
+    flex: 0 0 auto;
     background: white;
     border-radius: 10px;
-    padding: 8px;
+    padding: 3px;
+    border: 1px solid var(--gold);
 }
 
 .brand-name {
@@ -129,6 +135,8 @@ header {
     display: block;
     margin-top: 8px;
     font-size: 13px;
+    line-height: 1.45;
+    max-width: 320px;
 }
 
 nav {
@@ -308,8 +316,8 @@ footer a {
     }
 
     .brand img {
-        width: 65px;
-        height: 65px;
+        width: 76px;
+        height: 76px;
     }
 
     .brand-name {
@@ -351,17 +359,24 @@ footer a {
 #gallery-viewer img {display:block;max-width:85vw;max-height:75vh;object-fit:contain;margin:auto;}
 #gallery-viewer button {display:block;margin:0 0 10px auto;padding:8px 14px;cursor:pointer;}
 
+/* Keyboard navigation and accessible focus states */
+.skip-link { position:absolute; left:12px; top:12px; transform:translateY(-200%); background:var(--gold); color:var(--navy); padding:12px 16px; z-index:10000; font-weight:bold; border-radius:6px; }
+.skip-link:focus { transform:none; }
+a:focus-visible, button:focus-visible { outline:3px solid var(--gold); outline-offset:3px; box-shadow:0 0 0 6px var(--navy); }
+.business-hours { margin:0 auto 20px; line-height:1.7; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior:auto; } .service { transition:none; } }
 </style>
 </head>
 
 <body>
 
+<a class="skip-link" href="#main-content">Skip to main content</a>
 <header>
     <div class="brand">
         <img src="logo.png" alt="SiPE Ltd Company Logo">
         <div>
             <div class="brand-name">SiPE Ltd</div>
-            <small>Sound Insulation & Power Engineering</small>
+            <small>Design and Engineering Solutions</small>
         </div>
     </div>
 
@@ -374,14 +389,14 @@ footer a {
     </nav>
 </header>
 
-<main>
+<main id="main-content" tabindex="-1">
 
 <div class="hero" id="home">
     <p class="welcome">WELCOME TO SiPE LTD</p>
 
     <h1>Sound Insulation & Power Engineering Ltd</h1>
 
-    <p>Professional Acoustic, Interior Design and Engineering Solutions in Rwanda.</p>
+    <p>Design and Engineering Solutions</p>
 
     <a class="btn" href="#services">Explore Our Services</a>
 
@@ -636,6 +651,13 @@ footer a {
 
     </div>
 
+    <div class="business-hours">
+        <strong>Business Hours (Kigali time)</strong><br>
+        Monday – Friday: 8:00 AM – 6:00 PM<br>
+        Saturday: 8:00 AM – 1:00 PM<br>
+        Sunday: Closed
+    </div>
+
     <a class="btn" href="tel:+250788985802">Call Now</a>
 
     <a class="btn" href="https://wa.me/250788985802?text=Hello%20SiPE%20Ltd%2C%20I%20would%20like%20to%20request%20a%20quotation." target="_blank" rel="noopener">
@@ -703,7 +725,7 @@ viewer.addEventListener('click', e => { if(e.target === viewer) viewer.close(); 
 
 <script>
 function setCookieConsent(choice) {
-    localStorage.setItem('sipe_cookie_consent', choice);
+    try { localStorage.setItem('sipe_cookie_consent', choice); } catch (error) { /* Consent still applies in this session. */ }
 
     if (choice === 'accepted') {
         window['ga-disable-G-W2B3W5WVZR'] = false;
@@ -723,7 +745,8 @@ function setCookieConsent(choice) {
     document.getElementById('cookie-banner').hidden = true;
 }
 
-const cookieChoice = localStorage.getItem('sipe_cookie_consent');
+let cookieChoice = null;
+try { cookieChoice = localStorage.getItem('sipe_cookie_consent'); } catch (error) { /* Ask again when storage is unavailable. */ }
 
 if (cookieChoice === 'accepted') {
     enableAnalytics();
