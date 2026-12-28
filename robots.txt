@@ -2,4 +2,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://sipe-website.kwizerahonorre.workers.dev/sitemap.xml
+Sitemap: https://sipe.rw/sitemap.xml
